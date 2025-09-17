@@ -1,0 +1,154 @@
+{
+    "Hardware": {
+        "titulo": "Hardware",
+        "descricao": "Microcamp (204hrs)",
+        "conteudo": [
+            "Aprendi a montar, configurar e fazer manutenção de PCs, instalar sistemas operacionais e diagnosticar problemas de hardware e software."
+        ]
+    },
+
+    "Operador de Computador": {
+        "titulo": "Operador de Computador",
+        "descricao": "Prepara Cursos (80hrs)",
+        "conteudo": [
+            "Ganhei experiência em operar sistemas, executar programas, realizar backups e monitorar o desempenho de computadores com atenção a detalhes e segurança."
+        ]
+    },
+
+    "A partir do zero: iniciante em programação": {
+        "titulo": "A partir do zero: iniciante em programação",
+        "descricao": "Alura cursos (29hrs)",
+        "conteudo": [
+            "Aprendi lógica de programação, estruturas de dados básicas e resolvi problemas práticos criando meus primeiros códigos."
+        ],
+
+        "Cursos complementares": [
+            "Lógica de programação: mergulhe em programação com JavaScript 6h",
+            "Lógica de programação: explore funções e listas 6h",
+            "Git e GitHub: compartilhando e colaborando em projetos 8h",
+            "Lógica de programação: praticando com desafios 8h"
+        ],
+
+        "Conteúdos complementares": [
+            "Alura+: O que é Back-End e Front-End - 9min",
+            "Alura+: Próximos passos e carreiras em tecnologia - 8min",
+            "Artigo: VSCode: extensões mais usadas - 30min"
+        ]
+    },
+
+    "Linguagem C": {
+        "titulo": "Linguagem C",
+        "descricao": "Alura cursos (26hrs)",
+        "conteudo": [
+            "Desenvolvi programas usando C, estudando variáveis, funções, arrays e ponteiros, construindo soluções lógicas e eficientes."
+        ],
+
+         "Cursos complementares": [
+            "C: conhecendo a Linguagem das Linguagens 8h",
+            "C: avançando na linguagem 8h",
+            "C: recursos avançados da linguagem 8h"
+         ],
+
+         "Conteúdos complementares": [
+            "Artigo: Começando a programar com C | Alura - 30min",
+            "Video: C (A Linguagem de Programação que é uma MÃE) // Dicionário do Programador - YouTube - 60min"
+         ]
+        },
+
+    "A partir do zero: HTML e CSS para projetos web": {
+        "titulo": " A partir do zero: HTML e CSS para projetos web",
+        "descricao": "Alura cursos (51hrs)",
+        "conteudo": [
+            "Criei páginas web do zero, estruturando conteúdo com HTML, estilizando com CSS e aplicando responsividade e boas práticas visuais."
+        ],
+
+         "Cursos complementares": [
+            "HTML e CSS: ambientes de desenvolvimento, estrutura de arquivos e tags 8h",
+            "HTML e CSS: Classes, posicionamento e Flexbox 8h",
+            "HTML e CSS: cabeçalho, footer e variáveis CSS 6h",
+            "HTML e CSS: trabalhando com responsividade e publicação de projetos 6h",
+            "HTML e CSS: praticando HTML/CSS 8h",
+            "HTML e CSS: responsividade com mobile-first 12h"    
+         ],
+
+         "Conteúdos complementares": [
+            "Alura+: GitHub: diferentes maneiras de compartilhar seu projeto - 13min",
+            "Alura+: Transformando um site em responsivo - 10min",
+            "Artigo: HTML: o que é, como aprender e um Guia para iniciantes | Alura - 30min",
+            "Artigo: CSS: o que é, como usar no HTML e um Guia para iniciar | Alura - 30min",
+            "Artigo: Como colocar seu projeto no ar com o Github Pages? | Alura - 30min",
+            "Artigo: Srcset: Trabalhando com imagens responsivas - 30min"
+         ]
+    },
+
+    "Desenvolvimento Front-end": {
+        "titulo": "Desenvolvimento Front-end",
+        "descricao": "Alura cursos (61hrs)",
+        "conteudo": [
+            "Desenvolvi interfaces completas com HTML, CSS e JavaScript, manipulando DOM, implementando CRUD e construindo páginas dinâmicas."
+        ],
+
+         "Cursos complementares": [
+            "JavaScript: construindo páginas dinâmicas 8h",
+            "JavaScript: entendendo promises e async/await 6h",
+            "JavaScript: métodos de array 8h",
+            "JavaScript: manipulando elementos no DOM 6h",
+            "JavaScript: explorando a manipulação de elementos e da localStorage 8h",
+            "JavaScript: implementando CRUD com requisições HTTP 8h",
+            "JavaScript: evoluindo a sua aplicação com ES6+ 8h",
+            "Node.js e terminal: dominando o ambiente de desenvolvimento front-end 8h"
+       
+         ],
+
+         "Conteúdos complementares": [
+            "Artigo: Guia para manipular eventos no DOM com JavaScript: técnicas e exemplos práticos | Alura - 30min",
+            "Artigo: Entendendo Webpack, Vite e Babel: ferramentas essenciais no mundo do front-end | Alura - 30min"
+        ]
+    },
+
+    "Programação": {
+        "titulo": "Programação",
+        "descricao": "Alura cursos (34hrs)",
+        "conteudo": [
+            "Aprendi fundamentos de programação: estruturas de controle, funções e lógica, criando uma base sólida para projetos em diversas linguagens."
+        ]
+    },
+
+    "C++ Conhecendo a linguagem e a STL": {
+        "titulo": "C++ Conhecendo a linguagem e a STL",
+        "descricao": "Alura cursos (8hrs)",
+        "conteudo": [
+            "Estudei fundamentos do C++ e a STL, criando programas organizados e eficientes com variáveis, funções e estruturas de controle."
+        ]
+    },
+
+    
+    "Avançando com C++: entenda melhor a linguagem": {
+        "titulo": "Avançando com C++: entenda melhor a linguagem",
+        "descricao": "Alura cursos (10hrs)",
+        "conteudo": [
+            "Aprofundei meus conhecimentos em C++, trabalhando com ponteiros, referências, funções complexas e boas práticas de codificação."
+        ]
+    },
+
+    "Orientação a Objetos com C++: Classes, métodos e atributos": {
+        "titulo": "Orientação a Objetos com C++: Classes, métodos e atributos",
+        "descricao": "Alura cursos (10hrs)",
+        "conteudo": [
+            "Aprendi programação orientada a objetos com C++, criando classes, atributos e métodos, estruturando programas de forma modular."
+        ]
+    },
+
+    "Lógica de programação: comece em lógica com o jogo Pong e JavaScript": {
+        "titulo": "Lógica de programação: comece em lógica com o jogo Pong e JavaScript",
+        "descricao": "Alura cursos (6hrs)",
+        "conteudo": [
+            "Aprendi lógica de programação prática com JavaScript, desenvolvendo variáveis, loops e condições enquanto criava o jogo Pong."
+        ]
+    }
+
+
+}
+
+
+

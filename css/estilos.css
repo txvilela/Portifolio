@@ -1,0 +1,419 @@
+:root {
+    --azul-escuro: #041832;
+    --azul-claro: #4682B4;
+    --azul-medio: #144480;
+    --azul-destaque-light: #1875E9;
+    --cinza-escuro: #222222;
+    --cinza-medio: rgb(196, 196, 196, 0.1);
+    --branco: #FFFFFF;
+    --fundo: url(../img/tec-fundo.png);
+    --roxo: rgb(72, 61, 139);
+    --roxo2: rgb(108, 85, 163);
+    --roxo_link: rgb(72, 57, 136);
+}
+
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: "Josefin Sans", sans-serif;
+    background:  var(--azul-claro) url(../img/tec-fundo.png) no-repeat center center / cover;
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    overflow: auto;
+    font-size: 14px;
+    color: var(--cinza-escuro);
+    box-sizing: border-box;
+    text-align: center;
+    
+}
+
+.titulo__Pagina{
+    align-items: center;
+    font-family: "Libertinus Serif", serif;
+    color: var(--branco);
+
+}
+
+.menu__inicial {
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--cinza-medio);
+    box-shadow: 2px 0 5px rgba(0,0,0,0.5);
+}
+
+.itens__paginas {
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--branco);
+    padding: 15px 0px;
+    font-weight: bold;
+    gap: 20px;
+    padding: 20px;
+}
+
+.itens__paginas:hover {
+    background-color: var(--roxo2);
+    cursor: pointer;
+}
+
+.itens__paginas.selecionado {
+    background-color: var(--roxo);
+}
+
+.lista__paginas {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--cinza-medio);
+    list-style: none;
+    margin: 0;
+    padding: 0px;
+    
+}
+
+.icone__eu{
+    background-image: url(../img/eu.png);
+    display: inline-block;
+    width: 52px;
+    height: 42px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: transparent;
+}
+
+.icone__tec{
+    /* border: 1px solid red; /* pra ver se o bloco tá aparecendo e onde */   
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-image: url(../img/tec2.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: transparent; /* só pra garantir */
+    
+}
+
+.icone__servicos{
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-image: url(../img/service.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: transparent; /* só pra garantir */
+    
+}
+
+
+.icone__projetos{
+    display: inline-block;
+    width: 52px;
+    height: 52px;
+    background-image: url(../img/projetos.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-color: transparent; /* só pra garantir */ 
+}
+
+.secao__Servicos, .secao__Sobre__mim, .secao__Cursos, .projetos{
+    display:none;
+}
+
+
+.ativo{
+    display:block;
+}
+
+
+/* Pagina sobre mim */
+/* Pagina sobre mim */
+/* Pagina sobre mim */
+
+
+.meus__servicos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0px 20px;
+    list-style: none;
+    margin: 0;
+    justify-content: flex-start;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.servico{
+    flex: 1 1 250px;
+    background-color: var(--azul-escuro);
+    padding: 25px;
+    border-radius: 10px;
+    width: 30%;
+    min-width: 250px;
+    max-width: 30%;
+    height: auto;
+    color: var(--branco);
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.sub__Titulo{
+    text-align: center;
+    color: var(--branco);
+    font-size: 30px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.paragrafo__Lista{
+    color: var(--branco);
+    font-size: 20px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    text-align: left;
+
+}
+
+/* Pagina sobre os Cursos */
+/* Pagina sobre os Cursos */
+/* Pagina sobre os Cursos */
+
+
+.caixa {
+    display: flex;
+    align-items: center;
+    width: 50%; /* largura da área visível */
+    overflow-x:scroll ; /* habilita scroll horizontal */
+    overflow-y: hidden;
+    white-space: nowrap; /* impede quebra de linha */
+    padding: 60px;
+    margin: 10px auto;
+    justify-content: flex-start;
+    scrollbar-width: none; /* Firefox */
+    user-select: none;          /* impede seleção de texto */
+    -webkit-user-select: none;  /* Safari e Chrome */
+    -ms-user-select: none;      /* Edge e IE */
+}
+
+.caixa::-webkit-scrollbar{
+    display: none;
+}
+
+.item {
+    display: flex; /* mantém os itens na mesma linha */
+    min-width: 250px;
+    min-height: 200px;
+    margin: 0px 20px;
+    background-color: #1875E9;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease; /* deixa o zoom suave */
+    cursor: pointer;                 /* cursor de mãozinha */
+    line-height: normal;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+.item:hover {
+    transform: scale(1.1); /* aumenta 10% no hover */
+}
+
+.item.selecionado {
+    background-color: var(--roxo);
+    transform: scale(1.1); /* Mantém o zoom do hover */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.conteudo__curso{
+    background-color: rgb(101, 6, 156,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 800px;
+    height: auto;
+    border-radius: 50px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.sub__Titulo__carrocel {
+    text-align: center;
+    font-size: 25px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+    margin: 5px;
+}
+
+.sub__Titulo__curso {
+    color: rgb(255, 255, 255, 1);
+    text-align: center;
+    font-size: 60px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+    margin: 5px;
+}
+
+.conteudo__Lista__carrocel{
+    color: rgb(255, 255, 255, 1);
+    text-align: center;
+    font-size: 30px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+}
+
+.paragrafo__Lista__carrocel{
+    color: rgb(255, 255, 255, 1);
+    text-align: start;
+    font-size: 25px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+    margin: 25px;
+    
+}
+
+.lista__carrocel{
+    color: rgb(255, 255, 255, 1);
+    text-align: start;
+    font-size: 25px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+    list-style: none;
+}
+
+.li__lista__carrocel{
+    color: rgb(255, 255, 255, 1);
+    text-align: start;
+    font-size: 25px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    white-space: normal;
+    list-style: none;
+
+}
+
+
+.conteudo__curso p {
+    white-space: pre-line; /* Mantém as quebras de linha do JSON */
+}
+
+.destaque {
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #FFD700; /* dourado */
+}
+
+
+/*sobre mim ***
+***
+****/
+
+.campo__de__texto{
+    background-color: rgba(10, 4, 15, 0.7);
+    margin: 2% 10%;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 30px;
+
+}
+/* Referente a UL */
+/* Referente a UL */
+/* Referente a UL */
+
+.lista__topicos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item__lista{
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Aba projetos */
+/* Aba projetos */
+/* Aba projetos */
+
+.titulo__projeto{
+    color: var(--roxo2);
+    font-size: 50px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+}
+
+.link__projeto{
+    color: var(--roxo2);
+    font-size: 35px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.link__projeto:hover{
+    cursor: pointer;
+    color: var(--roxo_link);
+}
+
+.linguagens{
+    background-color: rgba(27, 20, 34, 0.7);
+    margin: 2% 10%;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.cPlusPlus{
+    background-color: rgba(74, 55, 90, 0.7);
+    margin: 2% 10%;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+
+
+.titulo__linguagem{
+    color: var(--roxo2);
+    font-size: 50px;
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+}
+
+/* proximas atualizações apos clicar nos icones em cima deixar
+ marcado que esta nele e pegar links dos projetos no github*/

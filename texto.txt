@@ -1,0 +1,19 @@
+    aki jas json
+    
+    },
+
+    "Operador de Computador": {
+        "titulo": "Operador de Computador",
+        "descricao": "Prepara Cursos (80hrs)",
+        "conteudo": [
+            ""
+        ]
+    },
+
+    "Operador de Computador": {
+        "titulo": "Operador de Computador",
+        "descricao": "Prepara Cursos (80hrs)",
+        "conteudo": [
+            ""
+        ]
+    },
